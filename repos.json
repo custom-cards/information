@@ -1,446 +1,781 @@
 {
-    "aftership-card": {
-        "changelog": "https://github.com/custom-cards/aftership-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/aftership-card/1.1.0/dist/aftership-card.js",
-        "version": "1.1.0",
-        "visit_repo": "https://github.com/custom-cards/aftership-card"
-    },
-    "alarm_control_panel-card": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/alarm_control_panel-card/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/alarm_control_panel-card/alarm_control_panel-card.js",
-        "version": "0.4.0",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/alarm_control_panel-card"
-    },
-    "auto-entities": {
-        "changelog": "https://github.com/thomasloven/lovelace-auto-entities",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-auto-entities/master/auto-entities.js",
-        "version": "4f2189",
-        "visit_repo": "https://github.com/thomasloven/lovelace-auto-entities"
-    },
-    "bar-card": {
-        "changelog": "https://github.com/custom-cards/bar-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/bar-card/1.3.1/bar-card.js",
-        "version": "1.3.1",
-        "visit_repo": "https://github.com/custom-cards/bar-card"
-    },
-    "beer-card": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/beer-card/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/beer-card/beer-card.js",
-        "version": "0.2.3",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/beer-card"
-    },
-    "bignumber-card": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/bignumber-card/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/bignumber-card/bignumber-card.js",
-        "version": "0.0.1",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/bignumber-card"
-    },
-    "browser-commander": {
-        "changelog": "https://github.com/thomasloven/lovelace-browser-commander",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-browser-commander/master/browser-commander.js",
-        "version": "dec650",
-        "visit_repo": "https://github.com/thomasloven/lovelace-browser-commander"
-    },
-    "button-card": {
-        "changelog": "https://github.com/custom-cards/button-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/button-card/1.11.1/dist/button-card.js",
-        "version": "1.11.1",
-        "visit_repo": "https://github.com/custom-cards/button-card"
-    },
-    "button-entity-row": {
-        "changelog": "https://github.com/custom-cards/button-entity-row",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/button-entity-row/v0.1.3/button-entity-row.js",
-        "version": "v0.1.3",
-        "visit_repo": "https://github.com/custom-cards/button-entity-row"
-    },
-    "canvas-gauge-card": {
-        "changelog": "https://github.com/custom-cards/canvas-gauge-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/canvas-gauge-card/0.0.2/canvas-gauge-card.js",
-        "version": "0.0.2",
-        "visit_repo": "https://github.com/custom-cards/canvas-gauge-card"
-    },
-    "card-loader": {
-        "changelog": "https://github.com/thomasloven/lovelace-card-loader",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-card-loader/master/card-loader.js",
-        "version": "f68ed5",
-        "visit_repo": "https://github.com/thomasloven/lovelace-card-loader"
-    },
-    "card-mod": {
-        "changelog": "https://github.com/thomasloven/lovelace-card-mod",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-card-mod/master/card-mod.js",
-        "version": "c45bce",
-        "visit_repo": "https://github.com/thomasloven/lovelace-card-mod"
-    },
-    "card-modder": {
-        "changelog": "https://github.com/thomasloven/lovelace-card-modder",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-card-modder/master/card-modder.js",
-        "version": "592b14",
-        "visit_repo": "https://github.com/thomasloven/lovelace-card-modder"
-    },
-    "card-tools": {
-        "changelog": "https://github.com/thomasloven/lovelace-card-tools",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-card-tools/master/card-tools.js",
-        "version": "0efed8",
-        "visit_repo": "https://github.com/thomasloven/lovelace-card-tools"
-    },
-    "circle-sensor-card": {
-        "changelog": "https://github.com/custom-cards/circle-sensor-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/circle-sensor-card/1.2.0/circle-sensor-card.js",
-        "version": "1.2.0",
-        "visit_repo": "https://github.com/custom-cards/circle-sensor-card"
-    },
-    "color-glance-card": {
-        "changelog": "https://github.com/thomasloven/lovelace-color-glance-card",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-color-glance-card/master/color-glance-card.js",
-        "version": "4717b8",
-        "visit_repo": "https://github.com/thomasloven/lovelace-color-glance-card"
-    },
-    "color-picker": {
-        "changelog": "https://github.com/thomasloven/lovelace-color-picker",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-color-picker/master/color-picker.js",
-        "version": "59a4be",
-        "visit_repo": "https://github.com/thomasloven/lovelace-color-picker"
-    },
-    "column-card": {
-        "changelog": "https://github.com/thomasloven/lovelace-column-card",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-column-card/master/column-card.js",
-        "version": "c8c80f",
-        "visit_repo": "https://github.com/thomasloven/lovelace-column-card"
-    },
-    "compact-custom-header": {
-        "changelog": "https://github.com/maykar/compact-custom-header/releases/tag/1.3.1",
-        "remote_location": "https://raw.githubusercontent.com/maykar/compact-custom-header/1.3.1/compact-custom-header.js",
-        "version": "1.3.1",
-        "visit_repo": "https://github.com/maykar/compact-custom-header"
-    },
-    "config-template-card": {
-        "changelog": "https://github.com/custom-cards/config-template-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/config-template-card/1.0.6/dist/config-template-card.js",
-        "version": "1.0.6",
-        "visit_repo": "https://github.com/custom-cards/config-template-card"
-    },
-    "cover-element": {
-        "changelog": "https://github.com/custom-cards/cover-element",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/cover-element/0.3.0/src/cover-element.js",
-        "version": "0.3.0",
-        "visit_repo": "https://github.com/custom-cards/cover-element"
-    },
-    "decluttering-card": {
-        "changelog": "https://github.com/custom-cards/decluttering-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/decluttering-card/0.2.0/dist/decluttering-card.js",
-        "version": "0.2.0",
-        "visit_repo": "https://github.com/custom-cards/decluttering-card"
-    },
-    "dual-gauge-card": {
-        "changelog": "https://github.com/custom-cards/dual-gauge-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/dual-gauge-card/master/dual-gauge-card.js",
-        "version": "0.4.0",
-        "visit_repo": "https://github.com/custom-cards/dual-gauge-card"
-    },
-    "dummy-entity-row": {
-        "changelog": "https://github.com/thomasloven/lovelace-dummy-entity-row",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-dummy-entity-row/master/dummy-entity-row.js",
-        "version": "c87792",
-        "visit_repo": "https://github.com/thomasloven/lovelace-dummy-entity-row"
-    },
-    "entity-attributes-card": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/entity-attributes-card/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/entity-attributes-card/entity-attributes-card.js",
-        "version": "0.1.1",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/entity-attributes-card"
-    },
-    "ext-weblink": {
-        "changelog": "https://github.com/custom-cards/ext-weblink",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/ext-weblink/0.3.2/ext-weblink.js",
-        "version": "0.3.2",
-        "visit_repo": "https://github.com/custom-cards/ext-weblink"
-    },
-    "favicon-counter": {
-        "changelog": "https://github.com/custom-cards/favicon-counter",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/favicon-counter/master/favicon-counter.js",
-        "version": null,
-        "visit_repo": "https://github.com/custom-cards/favicon-counter"
-    },
-    "flex-table-card": {
-        "changelog": "https://github.com/custom-cards/flex-table-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/flex-table-card/master/flex-table-card.js",
-        "version": "0.5.0",
-        "visit_repo": "https://github.com/custom-cards/flex-table-card"
-    },
-    "flower-card": {
-        "changelog": "https://github.com/thomasloven/lovelace-flower-card",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-flower-card/master/flower-card.js",
-        "version": "dd064a",
-        "visit_repo": "https://github.com/thomasloven/lovelace-flower-card"
-    },
-    "fold-entity-row": {
-        "changelog": "https://github.com/thomasloven/lovelace-fold-entity-row",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-fold-entity-row/master/fold-entity-row.js",
-        "version": "03e9f5",
-        "visit_repo": "https://github.com/thomasloven/lovelace-fold-entity-row"
-    },
-    "fullykiosk": {
-        "changelog": "https://github.com/thomasloven/lovelace-fullykiosk",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-fullykiosk/master/fullykiosk.js",
-        "version": "96feda",
-        "visit_repo": "https://github.com/thomasloven/lovelace-fullykiosk"
-    },
-    "gap-card": {
-        "changelog": "https://github.com/thomasloven/lovelace-gap-card",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-gap-card/master/gap-card.js",
-        "version": "d978f1",
-        "visit_repo": "https://github.com/thomasloven/lovelace-gap-card"
-    },
-    "gauge-card": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/gauge-card/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/gauge-card/gauge-card.js",
-        "version": "0.2.0",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/gauge-card"
-    },
-    "group-card": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/group-card/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/group-card/group-card.js",
-        "version": "0.0.2",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/group-card"
-    },
-    "group-element": {
-        "changelog": "https://github.com/custom-cards/group-element",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/group-element/0.5.0/src/group-element.js",
-        "version": "0.5.0",
-        "visit_repo": "https://github.com/custom-cards/group-element"
-    },
-    "home-setter": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/home-setter/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/home-setter/home-setter.js",
-        "version": "0.0.1",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/home-setter"
-    },
-    "homeassistant-gen": {
-        "changelog": "https://github.com/thomasloven/homeassistant-lovelace-gen",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/homeassistant-lovelace-gen/master/homeassistant-gen.js",
-        "version": "c0521e",
-        "visit_repo": "https://github.com/thomasloven/homeassistant-lovelace-gen"
-    },
-    "krisinfo-card": {
-        "changelog": "https://github.com/isabellaalstrom/krisinfo-card",
-        "remote_location": "https://raw.githubusercontent.com/isabellaalstrom/krisinfo-card/master/krisinfo-card.js",
-        "version": "1.2.0",
-        "visit_repo": "https://github.com/isabellaalstrom/krisinfo-card"
-    },
-    "layout-card": {
-        "changelog": "https://github.com/thomasloven/lovelace-layout-card",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-layout-card/master/layout-card.js",
-        "version": "83e2b1",
-        "visit_repo": "https://github.com/thomasloven/lovelace-layout-card"
-    },
-    "light-entity-row": {
-        "changelog": "https://github.com/custom-cards/light-entity-row",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/light-entity-row/v0.2.2/light-entity-row.js",
-        "version": "v0.2.2",
-        "visit_repo": "https://github.com/custom-cards/light-entity-row"
-    },
-    "list-card": {
-        "changelog": "https://github.com/custom-cards/list-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/list-card/0.0.9/list-card.js",
-        "version": "0.0.9",
-        "visit_repo": "https://github.com/custom-cards/list-card"
-    },
-    "long-press": {
-        "changelog": "https://github.com/thomasloven/lovelace-long-press",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-long-press/master/long-press.js",
-        "version": "ca07e2",
-        "visit_repo": "https://github.com/thomasloven/lovelace-long-press"
-    },
-    "markdown-mod": {
-        "changelog": "https://github.com/thomasloven/lovelace-markdown-mod",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-markdown-mod/master/markdown-mod.js",
-        "version": "09f056",
-        "visit_repo": "https://github.com/thomasloven/lovelace-markdown-mod"
-    },
-    "monster-card": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/monster-card/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/monster-card/monster-card.js",
-        "version": "0.2.3",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/monster-card"
-    },
-    "more-info-card": {
-        "changelog": "https://github.com/thomasloven/lovelace-more-info-card",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-more-info-card/master/more-info-card.js",
-        "version": "3bcc9c",
-        "visit_repo": "https://github.com/thomasloven/lovelace-more-info-card"
-    },
-    "nintendo-wishlist-card": {
-        "changelog": "https://github.com/custom-cards/nintendo-wishlist-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/nintendo-wishlist-card/master/nintendo-wishlist-card.js",
-        "version": null,
-        "visit_repo": "https://github.com/custom-cards/nintendo-wishlist-card"
-    },
-    "pc-card": {
-        "changelog": "https://github.com/custom-cards/pc-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/pc-card/v0.0.3/pc-card.js",
-        "version": "v0.0.3",
-        "visit_repo": "https://github.com/custom-cards/pc-card"
-    },
-    "plan-coordinates": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/plan-coordinates/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/plan-coordinates/plan-coordinates.js",
-        "version": "0.1.0",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/plan-coordinates"
-    },
-    "player": {
-        "changelog": "https://github.com/thomasloven/lovelace-player",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-player/master/player.js",
-        "version": "532667",
-        "visit_repo": "https://github.com/thomasloven/lovelace-player"
-    },
-    "podcast-card": {
-        "changelog": "https://github.com/custom-cards/podcast-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/podcast-card/1.0.3/dist/podcast-card.js",
-        "version": "1.0.3",
-        "visit_repo": "https://github.com/custom-cards/podcast-card"
-    },
-    "popup-card": {
-        "changelog": "https://github.com/thomasloven/lovelace-popup-card",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-popup-card/master/popup-card.js",
-        "version": "78d39a",
-        "visit_repo": "https://github.com/thomasloven/lovelace-popup-card"
-    },
-    "radial-menu": {
-        "changelog": "https://github.com/custom-cards/radial-menu",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/radial-menu/1.4.3/dist/radial-menu.js",
-        "version": "1.4.3",
-        "visit_repo": "https://github.com/custom-cards/radial-menu"
-    },
-    "rmv-card": {
-        "changelog": "https://github.com/custom-cards/rmv-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/rmv-card/master/rmv-card.js",
-        "version": null,
-        "visit_repo": "https://github.com/custom-cards/rmv-card"
-    },
-    "roku-card": {
-        "changelog": "https://github.com/custom-cards/roku-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/roku-card/0.0.8/roku-card.js",
-        "version": "0.0.8",
-        "visit_repo": "https://github.com/custom-cards/roku-card"
-    },
-    "secondaryinfo-entity-row": {
-        "changelog": "https://github.com/custom-cards/secondaryinfo-entity-row",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/secondaryinfo-entity-row/master/secondaryinfo-entity-row.js",
-        "version": null,
-        "visit_repo": "https://github.com/custom-cards/secondaryinfo-entity-row"
-    },
-    "slider-entity-row": {
-        "changelog": "https://github.com/thomasloven/lovelace-slider-entity-row",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-slider-entity-row/master/slider-entity-row.js",
-        "version": "93fe89",
-        "visit_repo": "https://github.com/thomasloven/lovelace-slider-entity-row"
-    },
-    "spotify-card": {
-        "changelog": "https://github.com/custom-cards/spotify-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/spotify-card/v1.6/src/spotify-card.js",
-        "version": "v1.6",
-        "visit_repo": "https://github.com/custom-cards/spotify-card"
-    },
-    "state-attribute-element": {
-        "changelog": "https://github.com/custom-cards/state-attribute-element",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/state-attribute-element/0.3.0/state-attribute-element.js",
-        "version": "0.3.0",
-        "visit_repo": "https://github.com/custom-cards/state-attribute-element"
-    },
-    "state-element": {
-        "changelog": "https://github.com/custom-cards/state-element",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/state-element/0.0.1/state-element.js",
-        "version": "0.0.1",
-        "visit_repo": "https://github.com/custom-cards/state-element"
-    },
-    "state-switch": {
-        "changelog": "https://github.com/thomasloven/lovelace-state-switch",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-state-switch/master/state-switch.js",
-        "version": "a64a9b",
-        "visit_repo": "https://github.com/thomasloven/lovelace-state-switch"
-    },
-    "surveillance-card": {
-        "changelog": "https://github.com/custom-cards/surveillance-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/surveillance-card/master/surveillance-card.js",
-        "version": "0.0.1",
-        "visit_repo": "https://github.com/custom-cards/surveillance-card"
-    },
-    "text-action-element": {
-        "changelog": "https://github.com/custom-cards/text-action-element",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/text-action-element/0.1.0/src/text-action-element.js",
-        "version": "0.1.0",
-        "visit_repo": "https://github.com/custom-cards/text-action-element"
-    },
-    "text-divider-row": {
-        "changelog": "https://github.com/custom-cards/text-divider-row",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/text-divider-row/1.0.3/text-divider-row.js",
-        "version": "1.0.3",
-        "visit_repo": "https://github.com/custom-cards/text-divider-row"
-    },
-    "text-element": {
-        "changelog": "https://github.com/custom-cards/text-element",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/text-element/0.0.2/text-element.js",
-        "version": "0.0.2",
-        "visit_repo": "https://github.com/custom-cards/text-element"
-    },
-    "theme-maker": {
-        "changelog": "https://github.com/thomasloven/lovelace-theme-maker",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-theme-maker/master/theme-maker.js",
-        "version": "cd0c8e",
-        "visit_repo": "https://github.com/thomasloven/lovelace-theme-maker"
-    },
-    "thermostat-card": {
-        "changelog": "https://github.com/ciotlosm/custom-lovelace/tree/master/thermostat-card/changelog.md",
-        "remote_location": "https://raw.githubusercontent.com/ciotlosm/custom-lovelace/master/thermostat-card/thermostat-card.js",
-        "version": "0.1.1",
-        "visit_repo": "https://github.com/ciotlosm/custom-lovelace/tree/master/thermostat-card"
-    },
-    "time-input-row": {
-        "changelog": "https://github.com/thomasloven/lovelace-time-input-row",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-time-input-row/master/time-input-row.js",
-        "version": "190189",
-        "visit_repo": "https://github.com/thomasloven/lovelace-time-input-row"
-    },
-    "toggle-lock-entity-row": {
-        "changelog": "https://github.com/thomasloven/lovelace-toggle-lock-entity-row",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-toggle-lock-entity-row/master/toggle-lock-entity-row.js",
-        "version": "a57ac1",
-        "visit_repo": "https://github.com/thomasloven/lovelace-toggle-lock-entity-row"
-    },
-    "tracker-card": {
-        "changelog": "https://github.com/custom-cards/tracker-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/tracker-card/master/tracker-card.js",
-        "version": "1.2.6",
-        "visit_repo": "https://github.com/custom-cards/tracker-card"
-    },
-    "untappd-card": {
-        "changelog": "https://github.com/custom-cards/untappd-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/untappd-card/master/dist/untappd-card.js",
-        "version": null,
-        "visit_repo": "https://github.com/custom-cards/untappd-card"
-    },
-    "upcoming-media-card": {
-        "changelog": "https://github.com/custom-cards/upcoming-media-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/upcoming-media-card/0.4.0/upcoming-media-card.js",
-        "version": "0.4.0",
-        "visit_repo": "https://github.com/custom-cards/upcoming-media-card"
-    },
-    "useful-markdown-card": {
-        "changelog": "https://github.com/thomasloven/lovelace-useful-markdown-card",
-        "remote_location": "https://raw.githubusercontent.com/thomasloven/lovelace-useful-markdown-card/master/useful-markdown-card.js",
-        "version": "b47860",
-        "visit_repo": "https://github.com/thomasloven/lovelace-useful-markdown-card"
-    },
-    "username-element": {
-        "changelog": "https://github.com/custom-cards/username-element",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/username-element/0.0.1/username-element.js",
-        "version": "0.0.1",
-        "visit_repo": "https://github.com/custom-cards/username-element"
-    },
-    "vertical-stack-in-card": {
-        "changelog": "https://github.com/custom-cards/vertical-stack-in-card",
-        "remote_location": "https://raw.githubusercontent.com/custom-cards/vertical-stack-in-card/v0.1.3/vertical-stack-in-card.js",
-        "version": "v0.1.3",
-        "visit_repo": "https://github.com/custom-cards/vertical-stack-in-card"
+  "organization": "custom-cards",
+  "generated_at": "2026-12-15T06:23:49Z",
+  "catalog_source": "https://raw.githubusercontent.com/hacs/default/master/plugin",
+  "repositories": [
+    {
+      "name": "bar-card",
+      "url": "https://github.com/custom-cards/bar-card",
+      "description": "Customizable Animated Bar card for Home Assistant Lovelace",
+      "archived": false,
+      "stars": 481,
+      "pushed_at": "2026-12-14",
+      "default_branch": "master",
+      "topics": [],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": false,
+      "latest_release": "3.2.0",
+      "latest_release_date": "2020-08-12"
+    },
+    {
+      "name": "beer-card",
+      "url": "https://github.com/custom-cards/beer-card",
+      "description": "This card give you a list of your wishlist items.",
+      "archived": false,
+      "stars": 3,
+      "pushed_at": "2021-01-13",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "0.2.4",
+      "latest_release_date": "2019-05-17"
+    },
+    {
+      "name": "bignumber-card",
+      "url": "https://github.com/custom-cards/bignumber-card",
+      "description": null,
+      "archived": false,
+      "stars": 148,
+      "pushed_at": "2022-01-31",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "0.0.6",
+      "latest_release_date": "2022-01-31"
+    },
+    {
+      "name": "boilerplate-card",
+      "url": "https://github.com/custom-cards/boilerplate-card",
+      "description": "A community driven blueprint for best practices",
+      "archived": false,
+      "stars": 255,
+      "pushed_at": "2026-12-14",
+      "default_branch": "master",
+      "topics": [
+        "boilerplate-card"
+      ],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": false,
+      "latest_release": "v2.0.1",
+      "latest_release_date": "2026-11-17"
+    },
+    {
+      "name": "button-card",
+      "url": "https://github.com/custom-cards/button-card",
+      "description": "❇️ Lovelace button-card for home assistant",
+      "archived": false,
+      "stars": 2546,
+      "pushed_at": "2026-12-14",
+      "default_branch": "dev",
+      "topics": [
+        "home-assistant",
+        "home-assistant-custom",
+        "home-automation",
+        "lovelace",
+        "lovelace-ui"
+      ],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "v7.1.1",
+      "latest_release_date": "2026-11-30"
+    },
+    {
+      "name": "button-entity-row",
+      "url": "https://github.com/custom-cards/button-entity-row",
+      "description": "Adds buttons to call services to entity cards",
+      "archived": false,
+      "stars": 108,
+      "pushed_at": "2024-01-20",
+      "default_branch": "master",
+      "topics": [
+        "buttons",
+        "entity-row",
+        "home-assistant",
+        "lovelace-ui"
+      ],
+      "license": null,
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": false,
+      "latest_release": "v0.4.1",
+      "latest_release_date": "2021-06-05"
+    },
+    {
+      "name": "camera-card",
+      "url": "https://github.com/custom-cards/camera-card",
+      "description": "📺 Camera Card for Lovelace",
+      "archived": true,
+      "stars": 16,
+      "pushed_at": "2019-04-25",
+      "default_branch": "master",
+      "topics": [],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "canvas-gauge-card",
+      "url": "https://github.com/custom-cards/canvas-gauge-card",
+      "description": "The card makes it possible to use gauges from https://canvas-gauges.com/",
+      "archived": false,
+      "stars": 219,
+      "pushed_at": "2026-12-14",
+      "default_branch": "master",
+      "topics": [],
+      "license": null,
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "0.91",
+      "latest_release_date": "2023-10-07"
+    },
+    {
+      "name": "check-button-card",
+      "url": "https://github.com/custom-cards/check-button-card",
+      "description": "Check Button Card is a button that tracks when it is last pressed, for the Home Assistant Lovelace front-end using MQTT auto discovery.",
+      "archived": false,
+      "stars": 113,
+      "pushed_at": "2021-12-22",
+      "default_branch": "master",
+      "topics": [],
+      "license": null,
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": true,
+      "latest_release": "1.3.0",
+      "latest_release_date": "2021-12-22"
+    },
+    {
+      "name": "circle-sensor-card",
+      "url": "https://github.com/custom-cards/circle-sensor-card",
+      "description": "A custom component for displaying sensor values as cards or elements",
+      "archived": false,
+      "stars": 214,
+      "pushed_at": "2022-06-02",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "1.2.2",
+      "latest_release_date": "2021-08-12"
+    },
+    {
+      "name": "cover-element",
+      "url": "https://github.com/custom-cards/cover-element",
+      "description": null,
+      "archived": false,
+      "stars": 18,
+      "pushed_at": "2019-06-03",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": true,
+      "latest_release": "0.3.0",
+      "latest_release_date": "2019-05-25"
+    },
+    {
+      "name": "custom-card-devcontainer",
+      "url": "https://github.com/custom-cards/custom-card-devcontainer",
+      "description": "A devcontainer for developing Home Assistant custom cards",
+      "archived": false,
+      "stars": 2,
+      "pushed_at": "2026-11-17",
+      "default_branch": "main",
+      "topics": [],
+      "license": null,
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": "v1.2.1",
+      "latest_release_date": "2026-11-17"
+    },
+    {
+      "name": "custom-card-helpers",
+      "url": "https://github.com/custom-cards/custom-card-helpers",
+      "description": "Custom Card Helper Functions/Types for Developers",
+      "archived": false,
+      "stars": 78,
+      "pushed_at": "2026-11-24",
+      "default_branch": "master",
+      "topics": [],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": "2.2.1",
+      "latest_release_date": "2026-11-16"
+    },
+    {
+      "name": "decluttering-card",
+      "url": "https://github.com/custom-cards/decluttering-card",
+      "description": "🧹 Declutter your lovelace configuration with the help of this card",
+      "archived": false,
+      "stars": 481,
+      "pushed_at": "2026-12-14",
+      "default_branch": "master",
+      "topics": [
+        "custom-cards",
+        "home-assistant",
+        "homeassistant",
+        "lovelace"
+      ],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "v1.0.0",
+      "latest_release_date": "2023-04-02"
+    },
+    {
+      "name": "dual-gauge-card",
+      "url": "https://github.com/custom-cards/dual-gauge-card",
+      "description": "Dual gauge custom card for Lovelace in Home Assistant",
+      "archived": false,
+      "stars": 220,
+      "pushed_at": "2024-07-23",
+      "default_branch": "master",
+      "topics": [],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": false,
+      "latest_release": "0.5.3",
+      "latest_release_date": "2021-05-09"
+    },
+    {
+      "name": "entity-attributes-card",
+      "url": "https://github.com/custom-cards/entity-attributes-card",
+      "description": "Entity Attributes",
+      "archived": false,
+      "stars": 70,
+      "pushed_at": "2021-06-05",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "0.1.2",
+      "latest_release_date": "2019-05-17"
+    },
+    {
+      "name": "ext-weblink",
+      "url": "https://github.com/custom-cards/ext-weblink",
+      "description": "Adds ext weblink with icon to picture-elements or entity cards",
+      "archived": true,
+      "stars": 16,
+      "pushed_at": "2021-06-05",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "favicon-counter",
+      "url": "https://github.com/custom-cards/favicon-counter",
+      "description": "Show a notification count badge.",
+      "archived": true,
+      "stars": 17,
+      "pushed_at": "2019-12-25",
+      "default_branch": "master",
+      "topics": [],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "flex-table-card",
+      "url": "https://github.com/custom-cards/flex-table-card",
+      "description": "Highly Flexible Lovelace Card - arbitrary contents/columns/rows, regex matched, perfect to show appdaemon created content and anything breaking out of the entity_id + attributes concept",
+      "archived": false,
+      "stars": 287,
+      "pushed_at": "2026-10-14",
+      "default_branch": "master",
+      "topics": [
+        "data-table",
+        "data-visualization",
+        "flexible-table",
+        "high-configurability",
+        "home-automation",
+        "homeassistant",
+        "javascript",
+        "lovelace",
+        "single-file",
+        "table-visualization"
+      ],
+      "license": "GPL-3.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "v1.5",
+      "latest_release_date": "2026-10-02"
+    },
+    {
+      "name": "gauge-card",
+      "url": "https://github.com/custom-cards/gauge-card",
+      "description": null,
+      "archived": false,
+      "stars": 50,
+      "pushed_at": "2022-05-01",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "0.2.3",
+      "latest_release_date": "2022-03-09"
+    },
+    {
+      "name": "group-card",
+      "url": "https://github.com/custom-cards/group-card",
+      "description": null,
+      "archived": false,
+      "stars": 24,
+      "pushed_at": "2021-06-12",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "0.0.6",
+      "latest_release_date": "2021-06-12"
+    },
+    {
+      "name": "group-element",
+      "url": "https://github.com/custom-cards/group-element",
+      "description": "A group element for picture-elements with dynamic toggle capability",
+      "archived": false,
+      "stars": 65,
+      "pushed_at": "2026-12-15",
+      "default_branch": "master",
+      "topics": [
+        "custom-card",
+        "hacs",
+        "home-assistant",
+        "lovelace"
+      ],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": "1.2",
+      "latest_release_date": "2026-12-15"
+    },
+    {
+      "name": "home-setter",
+      "url": "https://github.com/custom-cards/home-setter",
+      "description": null,
+      "archived": true,
+      "stars": 9,
+      "pushed_at": "2019-05-17",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "information",
+      "url": "https://github.com/custom-cards/information",
+      "description": null,
+      "archived": false,
+      "stars": 94,
+      "pushed_at": "2020-06-06",
+      "default_branch": "master",
+      "topics": [],
+      "license": null,
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "light-entity-row",
+      "url": "https://github.com/custom-cards/light-entity-row",
+      "description": "Entity row for lights with sliders for adjusting different values based on features",
+      "archived": false,
+      "stars": 57,
+      "pushed_at": "2023-01-28",
+      "default_branch": "master",
+      "topics": [],
+      "license": null,
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "marquee-state-element",
+      "url": "https://github.com/custom-cards/marquee-state-element",
+      "description": "Give you marquee formating of the state of a specified entity",
+      "archived": true,
+      "stars": 0,
+      "pushed_at": "2018-08-14",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "monster-card",
+      "url": "https://github.com/custom-cards/monster-card",
+      "description": "⚠️ DEPRECATED - MOVE TO AUTO-ENTITIES",
+      "archived": true,
+      "stars": 35,
+      "pushed_at": "2019-11-12",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "nintendo-wishlist-card",
+      "url": "https://github.com/custom-cards/nintendo-wishlist-card",
+      "description": "Displays a card showing Nintendo Switch games that are on sale from your wish list.",
+      "archived": false,
+      "stars": 16,
+      "pushed_at": "2024-01-30",
+      "default_branch": "master",
+      "topics": [
+        "home-assistant",
+        "lovelace-ui"
+      ],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "pc-card",
+      "url": "https://github.com/custom-cards/pc-card",
+      "description": "💵 Personal Capital Card",
+      "archived": false,
+      "stars": 8,
+      "pushed_at": "2019-10-21",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "plan-coordinates",
+      "url": "https://github.com/custom-cards/plan-coordinates",
+      "description": null,
+      "archived": false,
+      "stars": 30,
+      "pushed_at": "2021-06-05",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "rmv-card",
+      "url": "https://github.com/custom-cards/rmv-card",
+      "description": "Custom card for the RMV component.",
+      "archived": false,
+      "stars": 29,
+      "pushed_at": "2023-10-09",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "secondaryinfo-entity-row",
+      "url": "https://github.com/custom-cards/secondaryinfo-entity-row",
+      "description": "Custom entity row for HomeAssistant, providing additional types of data to be displayed in the secondary info area of the Lovelace Entities card",
+      "archived": false,
+      "stars": 190,
+      "pushed_at": "2021-06-05",
+      "default_branch": "master",
+      "topics": [],
+      "license": null,
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "slider-button-card",
+      "url": "https://github.com/custom-cards/slider-button-card",
+      "description": "A button card with integrated slider",
+      "archived": false,
+      "stars": 145,
+      "pushed_at": "2026-12-14",
+      "default_branch": "main",
+      "topics": [
+        "button-card",
+        "card",
+        "hacs",
+        "homeassistant",
+        "lovelace",
+        "lovelace-custom-card",
+        "slider"
+      ],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "spotify-card",
+      "url": "https://github.com/custom-cards/spotify-card",
+      "description": "Spotify playlist card for Home Assistant card",
+      "archived": false,
+      "stars": 409,
+      "pushed_at": "2026-12-14",
+      "default_branch": "master",
+      "topics": [],
+      "license": "NOASSERTION",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "stack-in-card",
+      "url": "https://github.com/custom-cards/stack-in-card",
+      "description": "🛠 group multiple cards into one card without the borders",
+      "archived": false,
+      "stars": 352,
+      "pushed_at": "2026-12-14",
+      "default_branch": "master",
+      "topics": [],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "state-attribute-element",
+      "url": "https://github.com/custom-cards/state-attribute-element",
+      "description": "Give you the specified attribute of an entity",
+      "archived": true,
+      "stars": 22,
+      "pushed_at": "2020-02-29",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "state-element",
+      "url": "https://github.com/custom-cards/state-element",
+      "description": "Give you the option to prefix the state-label with a formated string.",
+      "archived": true,
+      "stars": 16,
+      "pushed_at": "2020-08-11",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "surveillance-card",
+      "url": "https://github.com/custom-cards/surveillance-card",
+      "description": "A custom component for displaying camera feeds in the style of a surveillance system.",
+      "archived": false,
+      "stars": 267,
+      "pushed_at": "2023-05-15",
+      "default_branch": "master",
+      "topics": [
+        "camera",
+        "home-assistant",
+        "motion",
+        "security"
+      ],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "text-action-element",
+      "url": "https://github.com/custom-cards/text-action-element",
+      "description": null,
+      "archived": false,
+      "stars": 10,
+      "pushed_at": "2023-02-16",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "text-element",
+      "url": "https://github.com/custom-cards/text-element",
+      "description": "An element that can be used to show static text on the `picture-elements` card",
+      "archived": true,
+      "stars": 21,
+      "pushed_at": "2018-07-22",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "timer-card",
+      "url": "https://github.com/custom-cards/timer-card",
+      "description": "⏲ Lovelace Timer Card",
+      "archived": true,
+      "stars": 12,
+      "pushed_at": "2019-05-28",
+      "default_branch": "master",
+      "topics": [],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "tracker-card",
+      "url": "https://github.com/custom-cards/tracker-card",
+      "description": "A card to track custom cards and custom component updates.",
+      "archived": true,
+      "stars": 109,
+      "pushed_at": "2019-05-15",
+      "default_branch": "master",
+      "topics": [],
+      "license": null,
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "unused-card",
+      "url": "https://github.com/custom-cards/unused-card",
+      "description": "All your unused entities in a list",
+      "archived": false,
+      "stars": 32,
+      "pushed_at": "2026-12-15",
+      "default_branch": "master",
+      "topics": [],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": false,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "upcoming-media-card",
+      "url": "https://github.com/custom-cards/upcoming-media-card",
+      "description": "📺 A card to display upcoming episodes and movies from services like: Plex, Kodi, Radarr, Sonarr, and Trakt.",
+      "archived": false,
+      "stars": 448,
+      "pushed_at": "2026-07-07",
+      "default_branch": "master",
+      "topics": [
+        "hacs",
+        "home-assistant",
+        "home-assistant-frontend"
+      ],
+      "license": "MIT",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": true,
+      "latest_release": null,
+      "latest_release_date": null
+    },
+    {
+      "name": "username-element",
+      "url": "https://github.com/custom-cards/username-element",
+      "description": "Show the current logged in user.",
+      "archived": true,
+      "stars": 8,
+      "pushed_at": "2021-06-05",
+      "default_branch": "master",
+      "topics": [],
+      "license": "Apache-2.0",
+      "has_issues": true,
+      "hacs_json": true,
+      "in_catalog": false,
+      "latest_release": null,
+      "latest_release_date": null
     }
+  ]
 }
